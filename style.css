@@ -1,0 +1,323 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #faf7f2;
+    scroll-behavior: smooth;
+}
+
+header {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    background: rgba(128,0,0,0.9);
+    padding: 15px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    z-index: 1000;
+}
+.left-section {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.logo img {
+    padding-top: 8px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    color: #d3cddb;
+}
+
+.brand span {
+    display: block;
+    font-size: 15px;
+    letter-spacing: 4px;
+    color: #d7c6d7;
+}
+
+header ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.hero {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(128,0,0,0.7)),
+                url('https://images.unsplash.com/photo-1728566849631-f394d468f4be?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 50px;
+}
+
+.hero-buttons {
+    margin-top: 20px;
+}
+
+.hero button {
+    padding: 12px 28px;
+    margin: 10px;
+    border: none;
+    background: gold;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 30px;
+}
+
+.hero .outline {
+    background: transparent;
+    border: 2px solid gold;
+    color: white;
+}
+
+.section {
+    background: linear-gradient(rgba(0,0,0,0.2), rgba(22, 22, 22, 0.7)), url(https://media.istockphoto.com/id/1455224002/photo/gypsophila-flower-background.jpg?s=2048x2048&w=is&k=20&c=zstY8FNmOfyDNv3FQATK-JhUNWFRWRq-CWIo1ocNL8E=);
+    padding: 100px 60px;
+    text-align: center;
+}
+
+.section.dark {
+    background: #800000;
+    color: white;
+}
+
+.cards {
+    margin-top: 50px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    transition: 0.4s;
+    box-shadow: 0px 10px 25px rgba(0,0,0,0.1);
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0px 15px 35px rgba(0,0,0,0.2);
+}
+.drive-button-container {
+    text-align: center;
+    margin: 50px 0;
+}
+.gallery-description {
+    display: block;
+    margin-top: 20px;
+    font-size: 18px;
+    color: #ece9ec;
+    font-style: italic;
+}
+.drive-btn {
+    display: inline-block;
+    padding: 14px 32px;
+    font-size: 16px;
+    font-weight: 600;
+    font-family: 'Montserrat', sans-serif;
+    text-decoration: none;
+    color: white;
+    background: linear-gradient(45deg, #d4af37, #f5d58c);
+    border-radius: 30px;
+    transition: 0.3s ease;
+    box-shadow: 0 8px 20px rgba(212, 175, 55, 0.3);
+}
+
+.drive-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px rgba(212, 175, 55, 0.5);
+}
+
+/* Contact Title */
+.contact-title {
+        max-width: 700px;
+    margin: 0 auto 60px auto;
+    padding: 35px 40px;
+    background: #F3F0FF;   /* very light lavender */
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(120, 80, 200, 0.08);
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 40px;
+}
+
+/* Very Light Lavender Card */
+.contact-card {
+    max-width: 500px;
+    margin: 0 auto 60px auto;
+    padding: 35px 40px;
+    background: #F3F0FF;   /* very light lavender */
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(120, 80, 200, 0.08);
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* Contact Items */
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    font-size: 17px;
+}
+
+/* Icons */
+.contact-item i {
+    color: #800000;
+    font-size: 18px;
+    width: 22px;
+}
+
+/* Links */
+.contact-item a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+.contact-item a:hover {
+    color: #800000;
+}
+
+
+.map-container {
+    margin-top: 40px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0px 10px 25px rgba(0,0,0,0.2);
+}
+form button {
+    padding: 12px;
+    border: none;
+    background: #800000;
+    color: white;
+    font-weight: bold;
+    border-radius: 25px;
+}
+
+footer {
+    background: #111;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.whatsapp {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: #25D366;
+    color: white;
+    padding: 15px;
+    border-radius: 50%;
+    font-size: 20px;
+    text-decoration: none;
+}
+/* WhatsApp Floating Card */
+
+.whatsapp-card {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 18px;
+    background: rgba(0, 0, 0, 0.85);
+    backdrop-filter: blur(10px);
+    border-radius: 50px;
+    text-decoration: none;
+    color: white;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    transition: 0.3s ease;
+    z-index: 9999;
+}
+
+.whatsapp-card:hover {
+    transform: scale(1.05);
+}
+
+.whatsapp-icon {
+    background: #25D366;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    animation: pulse 1.8s infinite;
+}
+
+.whatsapp-text span {
+    font-weight: 600;
+    display: block;
+}
+
+.whatsapp-text small {
+    font-size: 12px;
+    color: #ccc;
+}
+
+/* Pulse Animation */
+@keyframes pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+    }
+    70% {
+        box-shadow: 0 0 0 15px rgba(37, 211, 102, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+    }
+}
+
+/* Mobile Optimization */
+@media (max-width: 600px) {
+    .whatsapp-text small {
+        display: none;
+    }
+}
+.whatsapp-icon {
+    background: #25D366;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: pulse 1.8s infinite;
+}
+
+.whatsapp-icon img {
+    width: 26px;
+    height: 26px;
+}
